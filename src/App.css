@@ -1,0 +1,97 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* New styles for forms and auth */
+.auth-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+}
+
+.auth-container input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.auth-container button.secondary {
+    margin-top: 10px;
+    background-color: transparent;
+    border-color: #535bf2;
+    color: #646cff;
+}
+
+.message-box {
+    color: red;
+    min-height: 1.2em;
+}
+
+.main-nav {
+    /* Updated for App.jsx's internal Nav component */
+    background-color: #1a1a1a;
+    padding: 1rem 2rem;
+    margin-bottom: 2rem;
+    border-bottom: 3px solid #646cff;
+    display: flex;
+    justify-content: flex-start; /* Changed for better layout */
+    align-items: center;
+    gap: 20px;
+}
+
+.main-nav h1 {
+    font-size: 1.5em;
+    margin: 0;
+    color: white;
+    margin-right: 30px;
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px;
+}
